@@ -1,9 +1,9 @@
 import { NextResponse } from "next/server";
-import { getCupMarketIntelligence } from "@/lib/cupmarket";
+import { getTournamentOverview } from "@/lib/cupmarket";
 
 export async function GET() {
   try {
-    const data = await getCupMarketIntelligence();
+    const data = await getTournamentOverview();
     return NextResponse.json({
       status: "ok",
       sourceCommit: data.sourceCommit,
