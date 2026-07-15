@@ -1,0 +1,10 @@
+.next/
+node_modules/
+.node_modules-incomplete/
+.node_modules-incomplete-2/
+.vercel/
+.env*
+!.env.example
+*.log
+.DS_Store
+*.tsbuildinfo
